@@ -1,14 +1,108 @@
 {
   "returnHeader": {
-    "ReturnTs": "2026-04-15T10:00:00",
+    "ReturnTs": "2026-04-15T14:22:00",
     "TaxYr": "2025",
     "TaxPeriodBeginDt": "2025-01-01",
     "TaxPeriodEndDt": "2025-12-31",
-    "ReturnTypeCd": "4562",
+    "ReturnTypeCd": "1040",
     "SoftwareId": "11111111",
-    "SoftwareVersionNum": "01000000"
+    "SoftwareVersionNum": "01000000",
+    "OriginatorGrp": {
+      "EFIN": "123456",
+      "OriginatorTypeCd": "OnlineFiler"
+    },
+    "Filer": {
+      "PrimarySSN": "400-00-1040",
+      "PrimaryNameControlTxt": "SMIT",
+      "PrimaryNameLine": {
+        "PersonFirstNm": "John",
+        "PersonLastNm": "Smith"
+      },
+      "USAddress": {
+        "AddressLine1Txt": "742 Evergreen Terrace",
+        "CityNm": "Springfield",
+        "StateAbbreviationCd": "IL",
+        "ZIPCd": "62701"
+      }
+    }
   },
   "formData": {
-    "documentId": "IRS4562-DOC-001"
+    "documentId": "IRS4562-DOC-001",
+    "softwareId": "11111111",
+    "softwareVersionNum": "01000000",
+    "BusinessOrActivityTxt": "Smith Consulting LLC",
+    "MaximumDollarLimitationAmt": 1250000,
+    "TotalCostOfSection179PropAmt": 8500,
+    "ThresholdCostOfSect179PropAmt": 3130000,
+    "ReductionInLimitationAmt": 0,
+    "DollarLimitationForTaxYearAmt": 1250000,
+    "ElectedProperty": [
+      {
+        "PropertyDesc": "Office laptop and monitor",
+        "CostForBusinessUseOnlyAmt": 3500,
+        "ElectedCostAmt": 3500
+      },
+      {
+        "PropertyDesc": "Office furniture and equipment",
+        "CostForBusinessUseOnlyAmt": 5000,
+        "ElectedCostAmt": 5000
+      }
+    ],
+    "TotalElectedCostSect179PropAmt": 8500,
+    "TentativeDeductionAmt": 8500,
+    "DisallowedDeductionCyovAmt": 0,
+    "BusinessIncomeLimitationAmt": 84000,
+    "Section179ExpenseDeductionAmt": 8500,
+    "NextYearCarryoverAmt": 0,
+    "SpecialAllowanceAmt": 0,
+    "OtherDepreciationAmt": 0,
+    "MACRSDedForAstInSrvcBfrPYAmt": 1200,
+    "GeneralDepreciationSystem": {
+      "GDS5YearProperty": [
+        {
+          "BasisForDepreciationAmt": 6000,
+          "RecoveryPrd": "5",
+          "DepreciationConventionCd": "HY",
+          "DepreciationMethodCd": "200DB",
+          "DepreciationDeductionAmt": 1200
+        }
+      ]
+    },
+    "TotalDepreciationAmt": 10900,
+    "EvidenceToSupportDeductionInd": "1",
+    "EvidenceWrittenInd": "1",
+    "MoreThanHalfBusinessUseProp": [
+      {
+        "PropertyDesc": "Ford Transit van",
+        "PlacedInServiceDt": "2025-03-15",
+        "BusinessInvestmentUsePct": "0.85",
+        "CostOrOtherBasisAmt": 38000,
+        "BasisForDepreciationAmt": 32300,
+        "RecoveryPrd": "5",
+        "DeprecMthdAndConventionTypeCd": "200 DB-HY",
+        "DepreciationDeductionAmt": 6460,
+        "ElectedSection179CostAmt": 0
+      }
+    ],
+    "TotalListedDepreciationAmt": 6460,
+    "TotalSection179ExpenseAmt": 0,
+    "VehicleUsage": [
+      {
+        "BusinessMilesCnt": 12000,
+        "CommutingMilesCnt": 500,
+        "OtherPersonalMilesCnt": 800,
+        "TotalMilesCnt": 13300,
+        "VehicleAvailableOffDutyHrsInd": "1",
+        "UsedPrimarilyByOwnerInd": "1",
+        "AnotherVehicleForPrsnlUseInd": "0"
+      }
+    ],
+    "PolicyNoPrsnlOrCmmtngUseInd": "0",
+    "PolicyNoPrsnlExcCmmtngUseInd": "0",
+    "TreatAllVehUseAsPrsnlUseInd": "0",
+    "ProvideOverNumVehAndHaveRecInd": "0",
+    "MeetRqrForAutoDemoUseInd": "0",
+    "AmortizationCostsBeforeTYAmt": 0,
+    "TotalAmortizationAmt": 0
   }
 }

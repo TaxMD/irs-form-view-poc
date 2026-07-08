@@ -1,14 +1,81 @@
 {
   "returnHeader": {
-    "ReturnTs": "2026-04-15T10:00:00",
+    "ReturnTs": "2026-04-15T14:22:00",
     "TaxYr": "2025",
     "TaxPeriodBeginDt": "2025-01-01",
     "TaxPeriodEndDt": "2025-12-31",
-    "ReturnTypeCd": "8839",
+    "ReturnTypeCd": "1040",
     "SoftwareId": "11111111",
-    "SoftwareVersionNum": "01000000"
+    "SoftwareVersionNum": "01000000",
+    "OriginatorGrp": {
+      "EFIN": "123456",
+      "OriginatorTypeCd": "OnlineFiler"
+    },
+    "Filer": {
+      "PrimarySSN": "400-00-1040",
+      "PrimaryNameControlTxt": "SMIT",
+      "PrimaryNameLine": {
+        "PersonFirstNm": "John",
+        "PersonLastNm": "Smith"
+      },
+      "USAddress": {
+        "AddressLine1Txt": "742 Evergreen Terrace",
+        "CityNm": "Springfield",
+        "StateAbbreviationCd": "IL",
+        "ZIPCd": "62701"
+      }
+    }
   },
   "formData": {
-    "documentId": "IRS8839-DOC-001"
+    "documentId": "IRS8839-DOC-001",
+    "softwareId": "11111111",
+    "softwareVersionNum": "01000000",
+    "AdoptedChild": [
+      {
+        "PersonFirstNm": "Lucas",
+        "PersonLastNm": "Smith",
+        "PersonNameControlTxt": "SMIT",
+        "ChildBirthYr": "2024",
+        "ForeignChildInd": "0",
+        "ChildSSN": "400-00-4444",
+        "AdoptionFinalInd": "X",
+        "AdoptionCreditMaxPerChildAmt": 17280,
+        "AdoptionCreditSameChildPYInd": "0",
+        "AdoptionCreditPriorYearAmt": 0,
+        "AdoptionNetAllowedTaxCreditAmt": 17280,
+        "QualifiedAdoptionExpenseAmt": 15000,
+        "AdoptionSmllrCreditOrExpnsAmt": 15000,
+        "CalculatedAdoptionCreditAmt": 15000,
+        "NetCalculatedAdoptionCreditAmt": 15000,
+        "NetCalculatedAdoptionCrAdjAmt": 15000,
+        "EmployerAdoptionExclMaxChldAmt": 17280,
+        "EmployerAdptnBnftSameChldPYInd": "0",
+        "EmployerAdoptionBenefitsPYAmt": 0,
+        "EmployerAdptnBnftLessAllwdAmt": 17280,
+        "EmployerAdoptionBnftPerChldAmt": 0,
+        "AllwdTaxCrOrEmplrAdptnBnftAmt": 15000,
+        "AdoptionBnftAGIPctExpnsAmt": 0,
+        "ExcludedBenefitsAmt": 0
+      }
+    ],
+    "AdoptionCreditModifiedAGIAmt": 90417,
+    "AdoptionCreditModifAGILimitAmt": 200000,
+    "AdoptionCrModifAGIGrtrAmtInd": "0",
+    "AdoptionCreditAdjModifAGIPct": "1.000",
+    "RefundableAdoptionCreditAmt": 0,
+    "NetAdoptionCreditExclCfwdAmt": 15000,
+    "RefundableAdptnCrCfwdExclAmt": 0,
+    "AdoptionCreditCfwdAmt": 0,
+    "NetAdoptionCreditCfwdAmt": 0,
+    "CreditLimitWorksheetAmt": 10950,
+    "NonrefundableAdoptionCreditAmt": 10950,
+    "EmployerAdoptionBenefitsAmt": 0,
+    "AdoptionBenefitsModifiedAGIAmt": 90417,
+    "AdoptionBnftModifAGIGrtrAmtInd": "0",
+    "AdoptionBnftModifAGILessLmtAmt": 0,
+    "AdoptionBenefitAdjModifAGIPct": "1.000",
+    "TotalExcludedBenefitsAmt": 0,
+    "ExcldMoreThanEmplrAdptnBnftInd": "0",
+    "TaxableBenefitsForm8839Amt": 0
   }
 }

@@ -1,14 +1,76 @@
 {
   "returnHeader": {
-    "ReturnTs": "2026-04-15T10:00:00",
+    "ReturnTs": "2026-03-15T10:00:00",
     "TaxYr": "2025",
     "TaxPeriodBeginDt": "2025-01-01",
     "TaxPeriodEndDt": "2025-12-31",
-    "ReturnTypeCd": "8908",
+    "ReturnTypeCd": "1120S",
     "SoftwareId": "11111111",
-    "SoftwareVersionNum": "01000000"
+    "SoftwareVersionNum": "01000000",
+    "OriginatorGrp": {
+      "EFIN": "123456",
+      "OriginatorTypeCd": "ERO"
+    },
+    "Filer": {
+      "EIN": "36-7890123",
+      "BusinessNameControlTxt": "GRNF",
+      "BusinessNameLine": {
+        "BusinessNameLine1Txt": "Greenfield Homes LLC"
+      },
+      "USAddress": {
+        "AddressLine1Txt": "500 Builder Way",
+        "CityNm": "Naperville",
+        "StateAbbreviationCd": "IL",
+        "ZIPCd": "60540"
+      }
+    }
   },
   "formData": {
-    "documentId": "IRS8908-DOC-001"
+    "documentId": "IRS8908-DOC-001",
+    "softwareId": "11111111",
+    "softwareVersionNum": "01000000",
+    "EligibleContractorInd": "1",
+    "BssQlfyNewEgyEfficientHmInd": "1",
+    "IssdEgyEfficiencySavCertInd": "1",
+    "TotCertifierCnt": 1,
+    "TotHomesCertifiedCnt": 4,
+    "TotalHomesMeetingStandardQty": 3,
+    "TotalHomesStandardAmt": 7500,
+    "TotalMfrHmMeetingStdQty": 1,
+    "TotalManufactureHomesAmt": 5000,
+    "TotQlfyEgyStarProgNotCertQty": 0,
+    "TotQlfyEgyStarProgNotCertAmt": 0,
+    "TotQlfyEgyStarProgCertQty": 0,
+    "TotQlfyEgyStarProgCertAmt": 0,
+    "TotQlfyEgyStarNotMetNotCertQty": 0,
+    "TotQlfyEgyStarNotMetNotCertAmt": 0,
+    "TotQlfyEgyStarNotMetCertQty": 0,
+    "TotQlfyEgyStarNotMetCertAmt": 0,
+    "EnergyEfficientHomeCreditAmt": 0,
+    "TotalCreditAmt": 12500,
+    "CertifierInformationGrp": [
+      {
+        "BusinessName": {
+          "BusinessNameLine1Txt": "Energy Star Home Certifiers Inc"
+        },
+        "StateAbbreviationCd": "IL",
+        "HomesCertifiedCnt": 4,
+        "OriginalModifiedCertCnt": 0
+      }
+    ],
+    "QualifiedHomesAddresses": [
+      {
+        "AddressLine1Txt": "101 Oak Ridge Dr",
+        "CityNm": "Naperville",
+        "StateAbbreviationCd": "IL",
+        "ZIPCd": "60540"
+      },
+      {
+        "AddressLine1Txt": "203 Maple Creek Ln",
+        "CityNm": "Naperville",
+        "StateAbbreviationCd": "IL",
+        "ZIPCd": "60540"
+      }
+    ]
   }
 }

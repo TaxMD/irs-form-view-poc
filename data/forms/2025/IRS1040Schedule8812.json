@@ -1,14 +1,61 @@
 {
   "returnHeader": {
-    "ReturnTs": "2026-04-15T10:00:00",
+    "ReturnTs": "2026-04-15T14:22:00",
     "TaxYr": "2025",
     "TaxPeriodBeginDt": "2025-01-01",
     "TaxPeriodEndDt": "2025-12-31",
     "ReturnTypeCd": "1040",
     "SoftwareId": "11111111",
-    "SoftwareVersionNum": "01000000"
+    "SoftwareVersionNum": "01000000",
+    "OriginatorGrp": {
+      "EFIN": "123456",
+      "OriginatorTypeCd": "OnlineFiler"
+    },
+    "Filer": {
+      "PrimarySSN": "400-00-1040",
+      "PrimaryNameControlTxt": "SMIT",
+      "PrimaryNameLine": {
+        "PersonFirstNm": "John",
+        "PersonLastNm": "Smith"
+      },
+      "USAddress": {
+        "AddressLine1Txt": "742 Evergreen Terrace",
+        "CityNm": "Springfield",
+        "StateAbbreviationCd": "IL",
+        "ZIPCd": "62701"
+      }
+    }
   },
   "formData": {
-    "documentId": "IRS1040Schedule8812-DOC-001"
+    "documentId": "IRS1040Schedule8812-DOC-001",
+    "softwareId": "11111111",
+    "softwareVersionNum": "01000000",
+    "AdjustedGrossIncomeAmt": 90417,
+    "ModifiedAGIAmt": 90417,
+    "QlfyChildUnderAgeSSNCnt": 2,
+    "QlfyChildUnderAgeSSNLimtAmt": 4000,
+    "OtherDependentCnt": 0,
+    "OtherDependentCreditAmt": 0,
+    "InitialCTCODCAmt": 4000,
+    "FilingStatusThresholdCd": "200000",
+    "ExcessAdjGrossIncomeAmt": 0,
+    "ModifiedAGIPhaseOutAmt": 0,
+    "CTCODCOverAGILimitInd": "0",
+    "CTCODCAfterAGILimitAmt": 4000,
+    "ACTCTaxLiabiltyLimitAmt": 12950,
+    "CTCODCAmt": 2000,
+    "ClaimACTCAllFilersGrp": {
+      "ACTCBeforeLimitAmt": 2000,
+      "QlfyChildUnderAgeSSNCnt": 2,
+      "QlfyChildUnderAgeSSNLimtAmt": 3400,
+      "ACTCAfterLimitAmt": 2000,
+      "TotalEarnedIncomeAmt": 87500,
+      "NontaxableCombatPayAmt": 0,
+      "EarnedIncmMoreThanSpecifiedInd": "1",
+      "NetTotalEarnedIncomeAmt": 86500,
+      "NetEarnedIncomeCalculatedAmt": 12975,
+      "ThreeOrMoreQlfyChildrenInd": "0"
+    },
+    "AdditionalChildTaxCreditAmt": 0
   }
 }
